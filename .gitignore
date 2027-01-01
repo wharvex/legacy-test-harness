@@ -1,0 +1,5 @@
+node_modules/
+legacy-app/dist/
+harness/artifacts/
+*.log
+.env

@@ -1,0 +1,22 @@
+{
+  "name": "legacy-ai-test-harness",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A legacy server-rendered app and a natural-language browser test harness.",
+  "workspaces": [
+    "legacy-app",
+    "harness"
+  ],
+  "scripts": {
+    "app:build": "npm --workspace legacy-app run build",
+    "app:start": "npm --workspace legacy-app run start",
+    "demo": "node harness/src/cli.js",
+    "test": "node --test harness/test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "allowScripts": {
+    "puppeteer@24.43.1": true
+  }
+}

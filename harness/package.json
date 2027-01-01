@@ -1,0 +1,8 @@
+{
+  "name": "legacy-ai-browser-harness",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "puppeteer": "24.43.1"
+  }
+}
